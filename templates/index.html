@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>KALPANA | PERSONAL SITE</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="../static/css/style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+        <div id="loader">
+
+<div class="spinner"></div>
+<div id="particles-js"></div>
+</div>
+        <div id="progress-bar"></div>
+        <header> 
+            <nav><div class="logo">
+                Kalpana
+            </div>
+
+            <ul>
+
+                <li><a href="#hero">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#certificates">Certificates</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul> 
+            <div class="theme-toggle">
+
+    <i id="theme-icon">🌙</i>
+
+</div>
+        </nav>
+        </header>
+        <main>
+
+        
+        <section id="hero">
+        <div class="hero-content"></div>
+        <div class="hero-text">
+
+            <h1>Hello, I'm <span>Kalpana</span></h1>
+
+            <h2>Computer Science Student</h2>
+
+            <p>
+                Passionate about Python, Flask, AI and
+                building useful web applications.
+            </p>
+
+
+        <a href="{{ url_for('static',filename='resume/MY_Resume.pdf') }}
+        "class="btn"
+        target="_blank">Show Resume</a>
+        </div>
+
+    </div>
+           
+</section>
+                      
+        <section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+
+            <img src="{{ url_for('static',
+            filename='images/WhatsApp Image 2026-06-07 at 13.05.57.jpg') }}">
+
+        </div>
+
+        <div class="about-text">
+
+            <h3>Who am I?</h3>
+
+            <p>
+
+                I am a Computer Science student passionate
+                about Python, Flask, Artificial Intelligence
+                and modern Web Development.
+
+            </p>
+
+            <p>
+
+                I enjoy solving real-world problems,
+                building intelligent applications,
+                and continuously learning new technologies.
+
+            </p>
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <h2>10+</h2>
+
+                    <p>Projects</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>5+</h2>
+
+                    <p>Certificates</p>
+
+                </div>
+
+                <div class="stat">
+
+                    <h2>2</h2>
+
+                    <p>Virtual Internships</p>
+
+                </div>
+
+            
+
+        </div>
+</div>
+    
+
+</section>
+
+        </section>
+        <section id="timeline">
+
+    <h2 class="section-title">
+
+        My Journey
+
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="year">
+
+                2024
+
+            </div>
+
+            <div class="content">
+
+                
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="year">
+
+                2024
+
+            </div>
+
+            <div class="content">
+
+                Started B.Tech in Computer Science at Govt. Women Engineering College ,Ajmer
+                CGPA : 9.33
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="year">
+             
+                2025
+
+            </div>
+
+            <div class="content">
+                
+                2ND YEAR CGPA : 9.01 
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+        <section id="skills">
+
+    <h2 class="section-title">
+        Skills
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+
+            <h3>Python</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar python"></div>
+
+            </div>
+
+            <span>95%</span>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>Flask</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar flask"></div>
+
+            </div>
+
+            <span>90%</span>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>HTML/CSS</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar html"></div>
+
+            </div>
+
+            <span>92%</span>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>JavaScript</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar js"></div>
+
+            </div>
+
+            <span>80%</span>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>SQL</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar sql"></div>
+
+            </div>
+
+            <span>85%</span>
+
+        </div>
+
+        <div class="skill-card">
+
+            <h3>Machine Learning</h3>
+
+            <div class="progress">
+
+                <div class="progress-bar ml"></div>
+
+            </div>
+
+            <span>STARTED 40%</span>
+
+        </div>
+
+    </div>
+
+</section>
+        <section id="projects">
+
+         <h2 class="section-title">
+
+Projects
+
+</h2>
+
+<div class="projects-grid">
+
+<div class="project-card">
+
+<h3> This Portfolio Website</h3>
+
+<p>
+
+Responsive portfolio using
+Flask, HTML, CSS and JavaScript.
+
+</p>
+
+<div class="project-buttons">
+
+<a href="#">Github</a>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<h3>Snake Game using Turtle Graphics</h3>
+
+<p>
+
+snake that eats food and score increase and game over by collisions.
+
+</p>
+
+<div class="project-buttons">
+
+<a href="https://github.com/kalpanayashrathkumar-blip/Snake-Game">Github</a>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<h3>Weather App </h3>
+
+<p>
+Weather app using HTML , CSS , JS and API key.
+
+</p>
+
+<div class="project-buttons">
+
+<a href="https://github.com/kalpanayashrathkumar-blip/weather-app/blob/master/script.js">Github</a>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+<div class="project-card">
+
+<h3>PDF to Audio converter</h3>
+
+<p>
+A simple Python application that converts the text inside a PDF file into an MP3 audio file using Google Text-to-Speech (gTTS). The application provides a file picker so you can easily select a PDF without entering the file path manually.
+
+</p>
+
+<div class="project-buttons">
+
+<a href="https://github.com/kalpanayashrathkumar-blip/PDF-to-Audio-Converter">Github</a>
+
+<a href="#">Live Demo</a>
+
+</div>
+
+</div>
+
+</div>   
+
+        </section>
+         <section id="certificates">
+
+            <h2>Certificates</h2>
+             <h2 class="section-title">
+
+Certificates
+
+</h2>
+
+<div class="certificate-list">
+
+<div class="certificate">
+
+PYTHON PROGRAMMING INTERNSHIP
+<img src="{{ url_for('static', filename='certificates/Screenshot_29-7-2026_171430_.jpeg') }}"
+         class="certificate-preview"
+         alt="Python Internship">
+</div>
+
+<div class="certificate">
+
+Python Bootcamp
+ <img src="{{ url_for('static', filename='certificates/python certificate.png') }}"
+         class="certificate-preview"
+         alt="Python Internship">
+</div>
+
+</div>
+
+        </section>
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+             <p>GMAIL : kalpanayashrathkumar@gmail.com</p>
+        </section>
+        </main>
+
+
+ <button id="topBtn">↑</button>
+         
+<div id="cursor"></div> 
+
+ <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+        <script src="{{ url_for('static',filename='js/reveal.js')}}"></script>
+        <script src="{{ url_for('static', filename='js/typing.js') }}"></script>
+        <script src="{{ url_for('static',filename='js/cursor.js')}}"></script>
+         <button id="topBtn">↑</button>
+    </body>      
+</html>
