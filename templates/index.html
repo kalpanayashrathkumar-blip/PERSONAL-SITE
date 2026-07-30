@@ -50,7 +50,7 @@
 
         
         <section id="hero">
-        <div class="hero-content"></div>
+        <div class="hero-content">
         <div class="hero-text">
 
             <h1>Hello, I'm <span>Kalpana</span></h1>
@@ -81,7 +81,9 @@
         <div class="about-image">
 
             <img src="{{ url_for('static',
-            filename='images/WhatsApp Image 2026-06-07 at 13.05.57.jpg') }}">
+            filename='images/kalpana-profile.jpg') }}"
+            alt="Portrait of Kalpana"
+            loading="lazy">
 
         </div>
 
@@ -155,12 +157,6 @@
             <div class="year">
 
                 2024
-
-            </div>
-
-            <div class="content">
-
-                
 
             </div>
 
@@ -311,8 +307,9 @@ Projects
 
 <p>
 
-Responsive portfolio using
-Flask, HTML, CSS and JavaScript.
+Responsive portfolio website developed using Flask,
+HTML, CSS and JavaScript to showcase projects,
+skills and certificates with a modern responsive UI.
 
 </p>
 
@@ -338,7 +335,11 @@ snake that eats food and score increase and game over by collisions.
 
 <div class="project-buttons">
 
-<a href="https://github.com/kalpanayashrathkumar-blip/Snake-Game">Github</a>
+<a href="https://github.com/kalpanayashrathkumar-blip/Snake-Game" 
+    target="_blank"
+    rel="noopener noreferrer">
+    Github
+</a>
 
 <a href="#">Live Demo</a>
 
@@ -357,7 +358,12 @@ Weather app using HTML , CSS , JS and API key.
 
 <div class="project-buttons">
 
-<a href="https://github.com/kalpanayashrathkumar-blip/weather-app/blob/master/script.js">Github</a>
+<a href="https://github.com/kalpanayashrathkumar-blip/weather-app/blob/master/script.js"
+target="_blank"
+    rel="noopener noreferrer">
+
+Github
+</a>
 
 <a href="#">Live Demo</a>
 
@@ -375,7 +381,12 @@ A simple Python application that converts the text inside a PDF file into an MP3
 
 <div class="project-buttons">
 
-<a href="https://github.com/kalpanayashrathkumar-blip/PDF-to-Audio-Converter">Github</a>
+<a href="https://github.com/kalpanayashrathkumar-blip/PDF-to-Audio-Converter"
+target="_blank"
+ rel="noopener noreferrer">
+
+Github
+</a>
 
 <a href="#">Live Demo</a>
 
@@ -391,7 +402,7 @@ A simple Python application that converts the text inside a PDF file into an MP3
             <h2>Certificates</h2>
              <h2 class="section-title">
 
-Certificates
+
 
 </h2>
 
@@ -402,7 +413,7 @@ Certificates
 PYTHON PROGRAMMING INTERNSHIP
 <img src="{{ url_for('static', filename='certificates/Screenshot_29-7-2026_171430_.jpeg') }}"
          class="certificate-preview"
-         alt="Python Internship">
+         alt="Python Programming  Internship Certificate">
 </div>
 
 <div class="certificate">
@@ -419,12 +430,16 @@ Python Bootcamp
         <section id="contact">
 
             <h2>Contact Me</h2>
-             <p>GMAIL : kalpanayashrathkumar@gmail.com</p>
+             <a href="mailto:kalpanayashrathkumar@gmail.com">
+
+kalpanayashrathkumar@gmail.com
+
+</a>
         </section>
         </main>
 
 
- <button id="topBtn">↑</button>
+ 
          
 <div id="cursor"></div> 
 
